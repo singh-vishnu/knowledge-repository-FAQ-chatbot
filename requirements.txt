@@ -1,0 +1,14 @@
+unstructured[all-docs]
+pillow
+pydantic
+lxml
+matplotlib
+unstructured-pytesseract
+tesseract-ocr
+langchain
+langchain_core
+langchain_openai
+langchain_community
+chromadb
+openai
+python-dotenv
